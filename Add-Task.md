@@ -9,3 +9,6 @@
     setter_id; the id of the admin assigning the task
     status; the progress of the task as an int
     report; documentation for completed task as a string
+
+### Function add_task($task_id,$task_name,$start_time,$end_time,$user_id,$setter_id,$status,$report); parameters of    the function for passing the values.
+       $this->query($str_query); Returns a query with the values
