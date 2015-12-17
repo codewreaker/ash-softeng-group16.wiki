@@ -8,6 +8,7 @@ Welcome to the ash-softeng-group16 wiki!
     start_time; the time the task is assigned as datetime
     end_time; the time the task is completed as datetime
     user_id; the id of the user being assigned to the task as an int
+    setter_id; the id of the admin assigning the task
     status; the progress of the task as an int
     report; documentation for completed task as a string
     
@@ -21,10 +22,11 @@ Welcome to the ash-softeng-group16 wiki!
    start_time; This is the time the task should start and should be changed if the task started late as datetime
    end_time; This is the time the task ended as datetime
    user_id; This is the person being assigned the task as an int
+   setter_id; This is the id of the admin assigning the task
    status; This is the current progress of the task as an int
    report; Documentation for the task 
    
-### Function edit_task($task_id,$task_name,$start_time,$end_time,$user_id,$status,$report); parameters of the function for passing the values.
+### Function edit_task($task_id,$task_name,$start_time,$end_time,$user_id,$setter_id,$status,$report); parameters of the function for passing the values.
     return $this->query($str_query); Returns a query with the values
 
 ## Function to delete a task from the database
