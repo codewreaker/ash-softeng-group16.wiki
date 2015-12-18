@@ -27,6 +27,7 @@ Once a user signs-up an email is sent the author's of the code to inform a new u
 This a section code used in the implementation
 `
     //This function creates a user with the security features implemented
+    
     public function createUser($email, $password,$fullname,$role,$contact,$is_admin = 0)
     {			
 	//Generate users salt
@@ -50,12 +51,11 @@ This a section code used in the implementation
 	}
 			
 	return false;
-    }`
+    }
 
 
 The Login function which logs a user in
 
-` 
  // This function is used to log a user in
     public function login($email, $password)
 {
