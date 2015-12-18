@@ -53,12 +53,9 @@ This a section code used in the implementation
 	return false;
     }
 
-
-The Login function which logs a user in
-
  // This function is used to log a user in
-    public function login($email, $password)
-{
+    
+    public function login($email, $password){
     $str = "SELECT * FROM se_user WHERE email='$email'";
 	//Select users row from database base on $email
     $this->query($str);
