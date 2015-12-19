@@ -1,6 +1,6 @@
-Class containing delete task function
+### Class containing delete task function
 
-Functions to view all tasks and delete a task stored in the database and list
+This class contains functions to view all tasks as a list and delete a task stored in the database by id.
 
 * $taskid
 The task id of a the value to be deleted or viewed 
